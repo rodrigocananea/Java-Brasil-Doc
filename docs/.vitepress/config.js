@@ -91,6 +91,7 @@ export default {
             { text: 'Status Serviço Sefaz', link: '/nfe/status-servico' },
             { text: 'Consulta Situação', link: '/nfe/consulta-situacao' },
             { text: 'Envio', link: '/nfe/envio' },
+            { text: 'DANFE Simplificado Tipo 2', link: '/nfe/danfe-simplificado-tipo2' },
             { text: 'Cancelamento', link: '/nfe/cancelamento' },
             { text: 'Carta de Correção Eletrônica', link: '/nfe/cce' },
             { text: 'Inutilização', link: '/nfe/inutilizacao' },
